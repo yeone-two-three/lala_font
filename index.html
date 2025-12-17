@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        /*눈누 폰트 불러오기*/
+        @font-face {
+            font-family: 'ChangwonDangamRounded';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2511-1@1.0/ChangwonDangamRound-Regular.woff2') format('woff2');
+            font-weight: normal;
+            font-display: swap;
+        }
+
+        .ChangwonDangamRounded {
+            font-family: 'ChangwonDangamRounded';
+        }
+
+        @font-face {
+        font-family: 'RomanticGumi';
+        src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2410-1@1.0/GumiRomanceTTF.woff2') format('woff2');
+        font-weight: normal;
+        font-display: swap;
+        }
+
+        .RomanticGumi {
+            font-family: 'RomanticGumi';
+        }
+
+
+        @font-face {
+            font-family: 'SchoolSafetyWave';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2402_keris@1.0/TTHakgyoansimMulgyeolR.woff2') format('woff2');
+            font-weight: 400;
+            font-display: swap;
+        }
+
+        .SchoolSafetyWave{
+            font-family: 'SchoolSafetyWave';
+        }
+
+
+            @font-face {
+        font-family: 'Cafe24ProSlim';
+        src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2511-1@1.0/Cafe24PROSlim-Bold.woff2') format('woff2');
+        font-weight: 700;
+        font-display: swap;
+        }
+
+        .Cafe24ProSlim {
+            font-family: "Cafe24ProSlim";
+        }
+
+
+            @font-face {
+        font-family: 'SlowGothic';
+        src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-01@1.0/neurimboGothicRegular.woff2') format('woff2');
+        font-weight: normal;
+        font-display: swap;
+        }
+
+        .SlowGothic {
+            font-family: "SlowGothic";
+        }
+
+
+            @font-face {
+        font-family: 'HsSantoki';
+        src: url('https://gcore.jsdelivr.net/gh/projectnoonnu/noonfonts_2201-2@1.0/HS-Regular.woff') format('woff');
+        font-weight: normal;
+        font-display: swap;
+        }
+
+        .HsSantoki {
+            font-family: "HsSantoki";
+        }
+
+
+            @font-face {
+        font-family: 'NoonnuBasicGothic';
+        src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noon-2410@1.0/NoonnuBasicGothicRegular.woff2') format('woff2');
+        font-weight: normal;
+        font-display: swap;
+        }
+
+    </style>
+
+<style>
+    #fonter div {border: black solid 1px;
+    }
+
+    #fonter { 
+        display:flex; 
+        flex-wrap: wrap;
+        gap:30px;
+    }
+
+
+    #fonter div {
+        display:flex;
+        flex-direction: column;
+        width:300px;
+        margin:20px;
+        padding:20px;
+    }
+
+    h2 {
+        margin:0;
+        min-height: 40px;
+    }
+
+    a {
+        margin:0;
+        font-family: 'NoonnuBasicGothic';
+        background-color: black;
+        color:white;
+        text-decoration: none;
+        display:inline-block;
+        align-self:flex-start;
+        margin-top:auto;
+    }
+
+    a:hover {
+        background-color:gray;
+        transform: scale(1.2);
+        transition: transform 0.7s, background-color 0.3s;
+    }
+
+    #header {
+        margin:20px;
+        padding:10px;
+        font-family: 'NoonnuBasicGothic';
+    }
+
+    p {
+        min-height: 20px;
+        width:100%;
+        overflow-wrap:break-word;
+    }
+
+</style>
+
+
+
+</head>
+
+<body>
+    <div id="header">
+        <h1>내 취향 폰트</h1>
+        <label>
+            크기:<input type="range" id="sizeInput">
+        </label>
+        <label>
+            미리보기:<input type="text" id="nameInput">
+        </label>
+    </div>
+
+    <div id="fonter">
+        <!--<div>
+            <h2 class="">폰트 이름</h2>
+            <p class="preview ">미리보기 글자</p>
+            <a href="" target="_blank">다운로드</a>
+        </div> -->
+
+        <div>
+            <h2 class="ChangwonDangamRounded">폰트 이름</h2>
+            <p class="preview ChangwonDangamRounded">미리보기 글자</p>
+            <a href="" target="_blank">다운로드</a>
+        </div>
+
+        <div>
+            <h2 class="RomanticGumi">폰트 이름</h2>
+            <p class="preview RomanticGumi">미리보기 글자</p>
+            <a href="" target="_blank">다운로드</a>
+        </div>
+
+        <div>
+            <h2 class="SchoolSafetyWave">폰트 이름</h2>
+            <p class="preview SchoolSafetyWave">미리보기 글자</p>
+            <a href="" target="_blank">다운로드</a>
+        </div>
+
+        <div>
+            <h2 class="Cafe24ProSlim">폰트 이름</h2>
+            <p class="preview Cafe24ProSlim">미리보기 글자</p>
+            <a href="" target="_blank">다운로드</a>
+        </div>
+
+        <div>
+            <h2 class="SlowGothic">폰트 이름</h2>
+            <p class="preview SlowGothic">미리보기 글자</p>
+            <a href="" target="_blank">다운로드</a>
+        </div>
+
+        <div>
+            <h2 class="HsSantoki">폰트 이름</h2>
+            <p class="preview HsSantoki">미리보기 글자</p>
+            <a href="" target="_blank">다운로드</a>
+        </div>
+
+    </div>
+    <script>
+
+        function textupdate() {
+            document.querySelectorAll(".preview").forEach(p => {
+                p.textContent = nameInput.value;
+            });
+        }
+        
+        nameInput.oninput = textupdate; 
+
+        function sizeupdate() {
+            document.querySelectorAll(".preview").forEach(p => {
+                p.style.fontSize = sizeInput.value + "px";
+            });
+        }
+
+        sizeInput.oninput = sizeupdate;
+
+    </script>
+
+
+</body>
+
+</html>
